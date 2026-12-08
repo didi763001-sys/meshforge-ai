@@ -1,0 +1,21 @@
+# Dépendances et builds
+node_modules
+.next
+out
+build
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets : ne JAMAIS envoyer sur GitHub
+.env
+.env*.local
+
+# Base locale des crédits (développement)
+.data
+
+# Vercel
+.vercel
+
+# Systèmes
+.DS_Store
+Thumbs.db
